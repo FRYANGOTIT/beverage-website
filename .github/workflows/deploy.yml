@@ -1,0 +1,64 @@
+# Copies the website to the server every time main changes.
+# Do not edit: the AI developer is told to leave this file alone.
+#
+# Needs, in the repo's Settings > Secrets and variables > Actions:
+#   secret   DEPLOY_SSH_KEY      private key of the server's deploy user (locked to this site's folder)
+#   variable DEPLOY_HOST         server address, e.g. 2.31.87.211
+#   variable DEPLOY_USER         deploy user on the server
+#   variable DEPLOY_KNOWN_HOSTS  output of: ssh-keyscan <server>
+# Until they are set, the workflow only checks the site and skips the upload.
+
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the site
+        run: |
+          test -f index.html || { echo "::error::index.html is missing at the top of the repository."; exit 1; }
+          echo "$(find . -type f -not -path './.git/*' | wc -l) files in the repository."
+
+      - name: Is the server set up yet?
+        id: ready
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          HOST: ${{ vars.DEPLOY_HOST }}
+        run: |
+          if [ -n "$KEY" ] && [ -n "$HOST" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::The server isn't connected yet, so nothing was uploaded."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload to the server
+        if: steps.ready.outputs.ok == 'true'
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          HOST: ${{ vars.DEPLOY_HOST }}
+          DUSER: ${{ vars.DEPLOY_USER }}
+          KNOWN: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          # Dot files, notes (*.md) and scripts (*.ps1) are not part of the website.
+          rsync -rtz --delete --chmod=D755,F644 \
+            --exclude='.*' --exclude='*.md' --exclude='*.ps1' \
+            -e "ssh -i ~/.ssh/deploy -o StrictHostKeyChecking=yes -o BatchMode=yes" \
+            ./ "$DUSER@$HOST:./"
+          rm -f ~/.ssh/deploy
+          echo "Website uploaded."
