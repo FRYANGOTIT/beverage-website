@@ -74,13 +74,65 @@ owner gives them, and never invent them.
 
 ## Business facts (fill in as the owner confirms them)
 
-- Company name:
-- Website address:
-- Based in: Oman (city: )
-- Sells: carbonated soft drinks, wholesale
-- Markets: Middle East and Africa (countries: )
-- WhatsApp:
-- Phone:
-- Email:
-- Address / Google Maps link:
-- Social links:
+Confirmed by the owner on 2027-01-02 unless marked "to confirm".
+
+- Company name: Hormuz Beverages. Brand on the bottles: HORMUZ / هرمز
+- Arabic company name (to confirm exact wording): بوابة هرمز للغذاء والأعمال
+- Website address: (not chosen yet)
+- Based in: Oman (city: to confirm). Made in Oman.
+- Why buyers choose us: tasty and refreshing drinks, made in Oman for the Omani and regional market,
+  Halal certified, produced according to the Oman Ministry of Health food safety regulations.
+- Markets now: Oman, UAE (Dubai), Yemen, Somalia.
+- Target markets: Africa, the Gulf (GCC) and the Arab countries.
+- Certifications: Halal certificate. Works according to the Oman Ministry of Health food safety
+  regulations. Nothing else may be claimed.
+- Minimum order: discussed on contact (don't show a number).
+- WhatsApp: (to confirm)
+- Phone: (to confirm)
+- Email: (to confirm)
+- Address / Google Maps link: (to confirm)
+- Instagram: https://www.instagram.com/hormuz.bevoman
+
+## Products
+
+"Carbonated flavored drink" (Arabic on the label: مشروب غازي منكه), glass bottles.
+Bottle size: to confirm (don't guess).
+
+Flavors:
+1. Sparkling water (unflavored)
+2. Pomegranate (رمان)
+3. Blackcurrant (توت بري)
+4. Blue Hawaii. The label in the photos reads "Blue Waves" with a surfing octopus; confirm the
+   name with the owner before publishing it.
+5. Pink Mojito (موهيتو وردي)
+6. Lebanese Lemonade (ليموناضة لبنانية)
+7. Coffee Cola (no photo yet)
+8. Mango Peach (no photo yet)
+
+Packs: 6-bottle pack or 12-bottle pack; cartons of 12 bottles.
+
+## Brand look
+
+- Logo: `images/logo-hormuz.png` (teal circle with orange Arabic calligraphy "هرمز", on white with
+  pale background swirls and the words "CARBONATED WATER"). A clean transparent version (PNG or SVG)
+  is still needed for the header; until then use it where its white background fits.
+- Colors from the logo: teal `#179486`, orange `#F3941F`, pale teal for backgrounds (about
+  `#E8F4F2`), lots of white. Each flavor has its own label color (pomegranate red, blackcurrant
+  purple, blue, pink, lemonade green), which suits product cards.
+- Style the owner wants: light colors, playful and interactive, like the Lebanese carbonated
+  drinks brand Freez (F-R-E-E-Z). Take inspiration only; don't copy its text, images or layout.
+  The labels have cartoon mascots (parrot, octopus, lemon, strawberry, DJ berry).
+
+## Photos in `images/`
+
+| File | Shows |
+|---|---|
+| `blue-hawaii-beach.jpg` | Blue bottle on a beach bag in the sand, sunglasses |
+| `four-flavors-on-cooler.jpg` | Lemonade, blue, pink mojito and blackcurrant bottles on a cooler lid |
+| `pink-mojito-and-blue-hawaii-cheers.jpg` | Two hands toasting pink and blue bottles, palm tree |
+| `pomegranate-palm-sky.jpg` | Pomegranate bottle held up against the sky and a palm tree |
+| `lebanese-lemonade-hand.jpg` | Lebanese Lemonade bottle held out toward the camera |
+| `cooler-with-ice.jpg` | Red cooler full of ice and bottles, picnic blanket |
+| `lineup-four-flavors-indoor.jpg` | Eight bottles in a row indoors (phone photo: use small or not at all) |
+
+All photos are portrait, 1066x1600 or 1200x1600, under 200 KB.
