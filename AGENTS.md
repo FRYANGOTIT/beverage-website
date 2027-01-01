@@ -13,18 +13,25 @@ owner gives them, and never invent them.
   no PHP and no database.
 - Whatever is on the `main` branch is copied to the server automatically within about a minute by
   `.github/workflows/deploy.yml`. Never edit, move or delete that workflow.
+- Until the domain is ready, the site is also published on GitHub Pages at
+  https://fryangotit.github.io/beverage-website/ by `.github/workflows/pages.yml`, which also runs
+  on every push to `main`. Never edit, move or delete that workflow either.
 - Make each change on its own branch and open a pull request. The owner merges it to publish.
   To undo a change, revert its pull request.
-- Files whose names start with a dot, `*.md` files and `*.ps1` files are never copied to the server.
+- Files whose names start with a dot, `*.md` files and `*.ps1` files are never published.
 
 ## Technical rules
 
 1. Only HTML, CSS, plain JavaScript, images and fonts. No frameworks or tools that need a build step
    (no React, Next.js, Vite, Tailwind CLI, npm packages) and no server-side code.
-2. `index.html` stays at the root. Other pages are `.html` files at the root; the server serves
-   `about.html` at `/about`, so link to `/about` (not `about.html`).
-3. Structure: `/css/style.css`, `/js/main.js`, `/images/` for every photo and logo. One shared
+2. `index.html` stays at the root. Other pages are `.html` files at the root, with no subfolders
+   for pages; the server serves `about.html` at `about`, so link to `about` (not `about.html`).
+   Link to the home page with `./`.
+3. Structure: `css/style.css`, `js/main.js`, `images/` for every photo and logo. One shared
    stylesheet and script for all pages; the same header, navigation and footer on every page.
+   Always use relative addresses without a leading slash (`images/logo.png`, not
+   `/images/logo.png`): the GitHub Pages preview lives under `/beverage-website/`, and a leading
+   slash breaks every image, style and link there.
 4. Browsers always re-check pages, CSS and JS, but they cache images. When an image changes, save it
    under a new file name instead of overwriting the old one.
 5. Mobile first: many buyers will open the site on a phone from WhatsApp. The layout must work at
@@ -95,15 +102,13 @@ Confirmed by the owner on 2027-01-02 unless marked "to confirm".
 
 ## Products
 
-"Carbonated flavored drink" (Arabic on the label: مشروب غازي منكه), glass bottles.
-Bottle size: to confirm (don't guess).
+"Carbonated flavored drink" (Arabic on the label: مشروب غازي منكه), 275 ml glass bottles.
 
 Flavors:
 1. Sparkling water (unflavored)
 2. Pomegranate (رمان)
 3. Blackcurrant (توت بري)
-4. Blue Hawaii. The label in the photos reads "Blue Waves" with a surfing octopus; confirm the
-   name with the owner before publishing it.
+4. Blue Hawaii (confirmed name; the label art shows a surfing octopus)
 5. Pink Mojito (موهيتو وردي)
 6. Lebanese Lemonade (ليموناضة لبنانية)
 7. Coffee Cola (no photo yet)
@@ -113,15 +118,37 @@ Packs: 6-bottle pack or 12-bottle pack; cartons of 12 bottles.
 
 ## Brand look
 
-- Logo: `images/logo-hormuz.png` (teal circle with orange Arabic calligraphy "هرمز", on white with
-  pale background swirls and the words "CARBONATED WATER"). A clean transparent version (PNG or SVG)
-  is still needed for the header; until then use it where its white background fits.
+- Logo: `images/logo-mark.png` is the round logo (teal circle, orange Arabic calligraphy "هرمز")
+  cut out on a transparent background, 512 px. Use this one everywhere.
+  `images/logo-hormuz.png` is the original artwork (with pale background swirls and the words
+  "CARBONATED WATER"); keep it as the source, don't use it on pages.
+  Also made from it: `favicon.png`, `apple-touch-icon.png`, and `og-image.jpg` (1200x630 picture
+  shown when the site is shared on WhatsApp and social media).
 - Colors from the logo: teal `#179486`, orange `#F3941F`, pale teal for backgrounds (about
   `#E8F4F2`), lots of white. Each flavor has its own label color (pomegranate red, blackcurrant
   purple, blue, pink, lemonade green), which suits product cards.
 - Style the owner wants: light colors, playful and interactive, like the Lebanese carbonated
   drinks brand Freez (F-R-E-E-Z). Take inspiration only; don't copy its text, images or layout.
   The labels have cartoon mascots (parrot, octopus, lemon, strawberry, DJ berry).
+
+## How the current site is built
+
+- One page, `index.html`, with sections: hero (flavor switcher with an animated bottle and rising
+  bubbles), Our drinks (8 flavor cards), Hormuz moments (photo carousel), Why Hormuz, Markets
+  (Oman, UAE, Yemen, Somalia on a sketch map), Wholesale (pack builder and specs), Become a
+  distributor (enquiry builder), footer.
+- The 8 flavor cards in "Our drinks" are the only place flavors are defined (name, Arabic name,
+  description, `data-color`, `data-soft`, `data-icon`, `data-short`). The hero switcher, the pack
+  builder and the enquiry form all read them. To add, rename or recolor a flavor, edit its card.
+  Arabic names are shown only for the flavors whose Arabic name appears on the label.
+- The bottles are drawn in code (`bottleSVG` in `js/main.js`), not photos. If the owner sends
+  product photos on a white background, they can replace or sit next to the drawings.
+- Contact buttons: `CONTACT` at the top of `js/main.js`. When the owner confirms a WhatsApp number
+  or email, fill it in there and the "Send on WhatsApp" / "Send by email" buttons appear in the
+  enquiry form. Also add them to the footer.
+- At launch on the real domain: remove `<meta name="robots" content="noindex">` and change the
+  `og:image` address from the GitHub Pages preview to `https://<domain>/images/og-image.jpg`.
+- Animations respect the visitor's "reduce motion" setting; keep that when adding new ones.
 
 ## Photos in `images/`
 
