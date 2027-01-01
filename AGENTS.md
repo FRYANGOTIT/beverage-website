@@ -13,18 +13,25 @@ owner gives them, and never invent them.
   no PHP and no database.
 - Whatever is on the `main` branch is copied to the server automatically within about a minute by
   `.github/workflows/deploy.yml`. Never edit, move or delete that workflow.
+- Until the domain is ready, the site is also published on GitHub Pages at
+  https://fryangotit.github.io/beverage-website/ by `.github/workflows/pages.yml`, which also runs
+  on every push to `main`. Never edit, move or delete that workflow either.
 - Make each change on its own branch and open a pull request. The owner merges it to publish.
   To undo a change, revert its pull request.
-- Files whose names start with a dot, `*.md` files and `*.ps1` files are never copied to the server.
+- Files whose names start with a dot, `*.md` files and `*.ps1` files are never published.
 
 ## Technical rules
 
 1. Only HTML, CSS, plain JavaScript, images and fonts. No frameworks or tools that need a build step
    (no React, Next.js, Vite, Tailwind CLI, npm packages) and no server-side code.
-2. `index.html` stays at the root. Other pages are `.html` files at the root; the server serves
-   `about.html` at `/about`, so link to `/about` (not `about.html`).
-3. Structure: `/css/style.css`, `/js/main.js`, `/images/` for every photo and logo. One shared
+2. `index.html` stays at the root. Other pages are `.html` files at the root, with no subfolders
+   for pages; the server serves `about.html` at `about`, so link to `about` (not `about.html`).
+   Link to the home page with `./`.
+3. Structure: `css/style.css`, `js/main.js`, `images/` for every photo and logo. One shared
    stylesheet and script for all pages; the same header, navigation and footer on every page.
+   Always use relative addresses without a leading slash (`images/logo.png`, not
+   `/images/logo.png`): the GitHub Pages preview lives under `/beverage-website/`, and a leading
+   slash breaks every image, style and link there.
 4. Browsers always re-check pages, CSS and JS, but they cache images. When an image changes, save it
    under a new file name instead of overwriting the old one.
 5. Mobile first: many buyers will open the site on a phone from WhatsApp. The layout must work at
@@ -139,8 +146,8 @@ Packs: 6-bottle pack or 12-bottle pack; cartons of 12 bottles.
 - Contact buttons: `CONTACT` at the top of `js/main.js`. When the owner confirms a WhatsApp number
   or email, fill it in there and the "Send on WhatsApp" / "Send by email" buttons appear in the
   enquiry form. Also add them to the footer.
-- At launch on the real domain: remove `<meta name="robots" content="noindex">` and make the
-  `og:image` address a full `https://<domain>/images/og-image.jpg`.
+- At launch on the real domain: remove `<meta name="robots" content="noindex">` and change the
+  `og:image` address from the GitHub Pages preview to `https://<domain>/images/og-image.jpg`.
 - Animations respect the visitor's "reduce motion" setting; keep that when adding new ones.
 
 ## Photos in `images/`
