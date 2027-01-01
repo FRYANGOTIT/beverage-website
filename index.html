@@ -3,16 +3,397 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Coming soon</title>
-  <meta name="description" content="Carbonated soft drinks, supplied wholesale from Oman to the Middle East and Africa. Our new website is coming soon.">
+  <title>Hormuz Beverages | Sparkling drinks made in Oman</title>
+  <meta name="description" content="Hormuz carbonated flavored drinks and sparkling water in 275 ml glass bottles. Made in Oman, Halal certified, supplied wholesale across the Gulf, the Arab world and Africa.">
+  <!-- Sample version: remove this line when the site launches on its own domain. -->
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#179486">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hormuz Beverages">
+  <meta property="og:title" content="Hormuz Beverages | Sparkling drinks made in Oman">
+  <meta property="og:description" content="Eight sparkling flavors in 275 ml glass bottles. Made in Oman, Halal certified, wholesale across the Gulf, the Arab world and Africa.">
+  <!-- Make this a full https:// address once the domain is known (WhatsApp needs that). -->
+  <meta property="og:image" content="/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="/js/main.js" defer></script>
 </head>
 <body>
-  <main class="soon">
-    <p class="soon__tag">Wholesale carbonated drinks · Oman</p>
-    <h1>Our new website is coming soon.</h1>
-    <p>Supplying the Middle East and Africa.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Hormuz Beverages, back to top">
+        <img class="brand-mark" src="/images/logo-mark.png" width="48" height="48" alt="">
+        <span class="brand-text">
+          <span class="brand-en">HORMUZ</span>
+          <span class="brand-sub">Beverages · Oman</span>
+        </span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <a href="#drinks">Our drinks</a>
+        <a href="#why">Why Hormuz</a>
+        <a href="#markets">Markets</a>
+        <a href="#wholesale">Wholesale</a>
+        <a class="btn btn-orange btn-small" href="#contact">Become a distributor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top" data-hero>
+      <canvas class="bubble-canvas" data-bubbles aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-pill"><span class="pulse-dot" aria-hidden="true"></span>Made in Oman · Halal certified</p>
+          <h1>Pop open a <span class="splash-word">wave<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 Q 27 2 52 12 T 102 12 T 152 12 T 198 10"/></svg></span> of flavor.</h1>
+          <p class="lead">Hormuz sparkling drinks: eight bright flavors in 275&nbsp;ml glass bottles, made in Oman for distributors across the Gulf, the Arab world and Africa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="#contact">Become a distributor</a>
+            <a class="btn btn-ghost" href="#drinks">See all 8 flavors</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>8</strong><span>flavors</span></li>
+            <li><strong>275&nbsp;ml</strong><span>glass bottles</span></li>
+            <li><strong>4</strong><span>countries supplied</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-blob" aria-hidden="true"></div>
+          <div class="stage-ring" aria-hidden="true"></div>
+          <button class="stage-bottle" type="button" data-stage-bottle aria-label="Shake the bottle"></button>
+          <div class="stage-info" aria-live="polite">
+            <p class="stage-name" data-stage-name>Blue Hawaii</p>
+            <p class="stage-desc" data-stage-desc>A bright blue tropical splash, made for the beach.</p>
+          </div>
+          <div class="flavor-chips" role="group" aria-label="Choose a flavor" data-chips></div>
+          <p class="stage-hint" aria-hidden="true">Tap the bottle to shake it</p>
+        </div>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 240 100 480 0 720 40 S 1200 90 1440 30 V90 H0 Z"/></svg>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-label="Hormuz at a glance">
+      <div class="marquee-track" data-marquee>
+        <span>Made in Oman</span><span class="star" aria-hidden="true">✦</span>
+        <span>Halal certified</span><span class="star" aria-hidden="true">✦</span>
+        <span>275 ml glass bottles</span><span class="star" aria-hidden="true">✦</span>
+        <span>Packs of 6 &amp; 12</span><span class="star" aria-hidden="true">✦</span>
+        <span>Oman · UAE · Yemen · Somalia</span><span class="star" aria-hidden="true">✦</span>
+        <span>8 sparkling flavors</span><span class="star" aria-hidden="true">✦</span>
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <section class="section drinks" id="drinks">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our drinks</p>
+          <h2>Eight flavors. One big fizz.</h2>
+          <p>Carbonated flavored drinks and sparkling water in 275&nbsp;ml glass bottles. Tap a bottle to see it fizz.</p>
+        </div>
+
+        <!-- One card per flavor. The hero switcher, the pack builder and the enquiry form read
+             their flavors from these cards: edit flavors here only. -->
+        <div class="flavor-grid">
+          <article class="flavor-card reveal" data-flavor="blue-hawaii" data-color="#1FA9E1" data-soft="#DDF2FB" data-icon="wave" data-short="BLUE HAWAII">
+            <button class="card-bottle" type="button" aria-label="Fizz the Blue Hawaii bottle"></button>
+            <h3>Blue Hawaii</h3>
+            <p class="desc">A bright blue tropical splash, made for the beach.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="pomegranate" data-color="#E23341" data-soft="#FDE4E4" data-icon="pomegranate" data-short="POMEGRANATE">
+            <button class="card-bottle" type="button" aria-label="Fizz the Pomegranate bottle"></button>
+            <h3>Pomegranate</h3>
+            <p class="ar" lang="ar" dir="rtl">رمان</p>
+            <p class="desc">Deep red, sweet and tangy, with a bright sparkle.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="pink-mojito" data-color="#F2719A" data-soft="#FDE6EE" data-icon="leaf" data-short="PINK MOJITO">
+            <button class="card-bottle" type="button" aria-label="Fizz the Pink Mojito bottle"></button>
+            <h3>Pink Mojito</h3>
+            <p class="ar" lang="ar" dir="rtl">موهيتو وردي</p>
+            <p class="desc">A pink twist on the mojito: fruity, fresh and fizzy.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="lebanese-lemonade" data-color="#7DBE3C" data-soft="#EAF5DC" data-icon="lemon" data-short="LEMONADE">
+            <button class="card-bottle" type="button" aria-label="Fizz the Lebanese Lemonade bottle"></button>
+            <h3>Lebanese Lemonade</h3>
+            <p class="ar" lang="ar" dir="rtl">ليموناضة لبنانية</p>
+            <p class="desc">Zesty lemonade, Lebanese style, served sparkling.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="blackcurrant" data-color="#6A3FA0" data-soft="#EEE6F8" data-icon="berries" data-short="BLACKCURRANT">
+            <button class="card-bottle" type="button" aria-label="Fizz the Blackcurrant bottle"></button>
+            <h3>Blackcurrant</h3>
+            <p class="ar" lang="ar" dir="rtl">توت بري</p>
+            <p class="desc">Dark berry flavor with a bold finish.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="mango-peach" data-color="#FFA534" data-soft="#FFF0DA" data-icon="mango" data-short="MANGO PEACH">
+            <button class="card-bottle" type="button" aria-label="Fizz the Mango Peach bottle"></button>
+            <h3>Mango Peach</h3>
+            <p class="desc">Sunny mango meets soft peach.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="coffee-cola" data-color="#6B3D24" data-soft="#F1E6DE" data-icon="bean" data-short="COFFEE COLA">
+            <button class="card-bottle" type="button" aria-label="Fizz the Coffee Cola bottle"></button>
+            <h3>Coffee Cola</h3>
+            <p class="desc">Classic cola with a smooth coffee twist.</p>
+          </article>
+          <article class="flavor-card reveal" data-flavor="sparkling-water" data-color="#9ED8E6" data-soft="#E7F6F9" data-icon="bubbles" data-short="SPARKLING">
+            <button class="card-bottle" type="button" aria-label="Fizz the Sparkling Water bottle"></button>
+            <h3>Sparkling Water</h3>
+            <p class="desc">Pure, crisp bubbles. No flavor, just fizz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section class="section gallery" id="moments" aria-labelledby="moments-title">
+      <div class="wrap gallery-head">
+        <div class="section-head reveal">
+          <p class="eyebrow">Hormuz moments</p>
+          <h2 id="moments-title">Made for sunny days.</h2>
+        </div>
+        <div class="gallery-buttons">
+          <button class="round-btn" type="button" data-gallery-prev aria-label="Previous photos">←</button>
+          <button class="round-btn" type="button" data-gallery-next aria-label="Next photos">→</button>
+        </div>
+      </div>
+      <div class="gallery-track" data-gallery tabindex="0" aria-label="Photos: scroll sideways">
+        <figure class="shot">
+          <img src="/images/pink-mojito-and-blue-hawaii-cheers.jpg" width="1066" height="1600" loading="lazy" alt="Two hands toasting with Pink Mojito and Blue Hawaii bottles under a palm tree">
+          <figcaption>Cheers under the palms</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/images/blue-hawaii-beach.jpg" width="1066" height="1600" loading="lazy" alt="A Blue Hawaii bottle resting on a beach bag in the sand, next to sunglasses">
+          <figcaption>Blue Hawaii, beach ready</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/images/pomegranate-palm-sky.jpg" width="1066" height="1600" loading="lazy" alt="A Pomegranate bottle held up against a blue sky and a palm tree">
+          <figcaption>Pomegranate in the sun</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/images/four-flavors-on-cooler.jpg" width="1066" height="1600" loading="lazy" alt="Lebanese Lemonade, Blue Hawaii, Pink Mojito and Blackcurrant bottles on a cooler lid">
+          <figcaption>Pick your color</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/images/lebanese-lemonade-hand.jpg" width="1066" height="1600" loading="lazy" alt="A hand holding out a Lebanese Lemonade bottle">
+          <figcaption>Lebanese Lemonade, served</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section why" id="why">
+      <div class="wrap why-grid">
+        <div class="why-photo reveal">
+          <img src="/images/cooler-with-ice.jpg" width="1066" height="1600" loading="lazy" alt="A red cooler full of ice and Hormuz bottles in several flavors">
+          <svg class="spin-badge" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="badge-circle" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+            <circle cx="100" cy="100" r="98" fill="#F3941F"/>
+            <g class="badge-ring"><text><textPath href="#badge-circle" textLength="462" lengthAdjust="spacing">MADE IN OMAN ✦ HALAL CERTIFIED ✦</textPath></text></g>
+            <image href="/images/logo-mark.png" x="62" y="62" width="76" height="76"/>
+          </svg>
+        </div>
+        <div class="why-copy">
+          <div class="section-head reveal">
+            <p class="eyebrow">Why Hormuz</p>
+            <h2>Refreshing in every bottle, proudly made in Oman.</h2>
+          </div>
+          <ul class="why-list">
+            <li class="reveal">
+              <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h10l-1.5 17a2 2 0 0 1-2 1.8h-3a2 2 0 0 1-2-1.8z"/><path d="M7.5 8h9"/><circle cx="11" cy="13" r="1"/><circle cx="13.5" cy="16.5" r="1"/></svg></span>
+              <div><h3>Tasty and refreshing</h3><p>Eight bright flavors, best served ice-cold.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><h3>Made in Oman</h3><p>Produced in Oman, for the Omani market and the region.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+              <div><h3>Halal certified</h3><p>Our drinks hold a Halal certificate.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3.5h6v2H9z"/><path d="M8.5 12l2.2 2.2L15.5 9.5"/></svg></span>
+              <div><h3>Food safety first</h3><p>We work according to the Oman Ministry of Health food safety regulations.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARKETS -->
+    <section class="section markets" id="markets">
+      <div class="wrap markets-grid">
+        <div class="markets-copy">
+          <div class="section-head reveal">
+            <p class="eyebrow eyebrow-light">Where we are</p>
+            <h2>From Oman to the region.</h2>
+            <p>Hormuz drinks already reach buyers in four countries. Next: more of Africa, the Gulf and the Arab world.</p>
+          </div>
+          <ul class="country-list reveal" data-countries>
+            <li><button type="button" data-country="oman" class="is-home"><span class="dot" aria-hidden="true"></span>Oman <small>Home</small></button></li>
+            <li><button type="button" data-country="uae"><span class="dot" aria-hidden="true"></span>United Arab Emirates <small>Dubai</small></button></li>
+            <li><button type="button" data-country="yemen"><span class="dot" aria-hidden="true"></span>Yemen</button></li>
+            <li><button type="button" data-country="somalia"><span class="dot" aria-hidden="true"></span>Somalia</button></li>
+          </ul>
+          <p class="next-markets reveal"><span>Growing into</span> <b>Africa</b> <b>GCC</b> <b>Arab countries</b></p>
+        </div>
+
+        <figure class="radar reveal">
+          <svg viewBox="0 0 400 400" role="img" aria-labelledby="radar-title">
+            <title id="radar-title">Map sketch: Hormuz ships from Oman to the UAE, Yemen and Somalia</title>
+            <g class="radar-rings">
+              <circle cx="290" cy="130" r="80"/>
+              <circle cx="290" cy="130" r="160"/>
+              <circle cx="290" cy="130" r="240"/>
+              <circle class="ring-next" cx="290" cy="130" r="320"/>
+            </g>
+            <g class="radar-sweep"><path d="M290 130 L290 -190 A320 320 0 0 1 516 -96 Z"/></g>
+            <g class="routes">
+              <path data-route="uae" d="M290 130 Q 258 88 229 95"/>
+              <path data-route="yemen" d="M290 130 Q 212 128 154 193"/>
+              <path data-route="somalia" d="M290 130 Q 178 178 127 293"/>
+            </g>
+            <g class="place" data-place="uae"><circle class="halo" cx="229" cy="95" r="14"/><circle class="pin" cx="229" cy="95" r="7"/><text x="229" y="72" text-anchor="middle">UAE</text></g>
+            <g class="place" data-place="yemen"><circle class="halo" cx="154" cy="193" r="14"/><circle class="pin" cx="154" cy="193" r="7"/><text x="136" y="198" text-anchor="end">Yemen</text></g>
+            <g class="place" data-place="somalia"><circle class="halo" cx="127" cy="293" r="14"/><circle class="pin" cx="127" cy="293" r="7"/><text x="109" y="298" text-anchor="end">Somalia</text></g>
+            <g class="place home" data-place="oman">
+              <circle class="pulse" cx="290" cy="130" r="12"/>
+              <circle class="pulse pulse-2" cx="290" cy="130" r="12"/>
+              <circle class="pin" cx="290" cy="130" r="11"/>
+              <text x="308" y="128">Oman</text>
+              <text class="sub" x="308" y="146">home</text>
+            </g>
+            <text class="radar-next" x="200" y="348" text-anchor="middle">Next: Africa · GCC · Arab world</text>
+            <g class="compass" transform="translate(370 30)"><path d="M0 -14 L6 6 L0 2 L-6 6 Z"/><text y="22" text-anchor="middle">N</text></g>
+          </svg>
+          <figcaption>Sketch, not to scale.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WHOLESALE -->
+    <section class="section wholesale" id="wholesale">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Wholesale</p>
+          <h2>Packed for your shelves.</h2>
+          <p>Simple formats for distributors, wholesalers and retailers.</p>
+        </div>
+        <div class="pack-grid">
+          <div class="pack-builder reveal">
+            <div class="segmented" role="group" aria-label="Pack size">
+              <button type="button" aria-pressed="true" data-pack="6">6-bottle pack</button>
+              <button type="button" aria-pressed="false" data-pack="12">12-bottle pack</button>
+            </div>
+            <div class="carton" data-carton>
+              <div class="carton-bottles" data-carton-bottles></div>
+              <div class="carton-front" aria-hidden="true">
+                <img src="/images/logo-mark.png" width="56" height="56" alt="">
+                <span>HORMUZ</span>
+              </div>
+            </div>
+            <p class="pack-caption" data-pack-caption aria-live="polite">6 bottles · 275 ml glass</p>
+            <div class="pack-flavors" role="group" aria-label="Flavor shown in the pack" data-pack-flavors></div>
+          </div>
+          <dl class="spec-list reveal">
+            <div><dt>Bottle</dt><dd>275 ml glass</dd></div>
+            <div><dt>Packs</dt><dd>6 or 12 bottles</dd></div>
+            <div><dt>Carton</dt><dd>12 bottles</dd></div>
+            <div><dt>Flavors</dt><dd>8, including unflavored sparkling water</dd></div>
+            <div><dt>Certification</dt><dd>Halal</dd></div>
+            <div><dt>Minimum order</dt><dd>Agreed together when you contact us</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <div class="section-head reveal">
+            <p class="eyebrow">Become a distributor</p>
+            <h2>Let's fill your shelves with fizz.</h2>
+            <p>Tell us what you need and where. We'll get back to you to talk prices and minimum order.</p>
+          </div>
+          <a class="insta-card reveal" href="https://www.instagram.com/hormuz.bevoman" target="_blank" rel="noopener">
+            <span class="insta-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" class="fill"/></svg></span>
+            <span><b>@hormuz.bevoman</b><small>Follow us and send us a message on Instagram</small></span>
+          </a>
+        </div>
+
+        <form class="enquiry reveal" data-enquiry novalidate>
+          <h3>Build your enquiry</h3>
+          <div class="field-row">
+            <label>Your company <input name="company" autocomplete="organization" placeholder="Company name"></label>
+            <label>Country <input name="country" autocomplete="country-name" placeholder="Where do you sell?"></label>
+          </div>
+          <fieldset>
+            <legend>Flavors you're interested in</legend>
+            <div class="chip-set" data-enquiry-flavors></div>
+          </fieldset>
+          <fieldset>
+            <legend>Pack</legend>
+            <div class="radio-row">
+              <label class="radio"><input type="radio" name="pack" value="6-bottle packs"> 6-bottle packs</label>
+              <label class="radio"><input type="radio" name="pack" value="12-bottle packs"> 12-bottle packs</label>
+              <label class="radio"><input type="radio" name="pack" value="" checked> Not sure yet</label>
+            </div>
+          </fieldset>
+          <label>Cartons per order (about) <input name="cartons" type="number" min="1" inputmode="numeric" placeholder="For example 200"></label>
+          <div class="preview">
+            <p class="preview-label">Your message</p>
+            <p class="preview-text" data-enquiry-preview></p>
+          </div>
+          <div class="enquiry-actions" data-enquiry-actions>
+            <button type="button" class="btn btn-orange" data-copy>Copy message</button>
+            <a class="btn btn-teal" href="https://ig.me/m/hormuz.bevoman" target="_blank" rel="noopener" data-send-instagram>Copy &amp; open Instagram</a>
+          </div>
+          <p class="form-note">Instagram can't fill in the message for you: we copy it, you paste it in the chat.</p>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 300 0 520 70 760 40 S 1200 0 1440 36 V0 H0 Z"/></svg>
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="/images/logo-mark.png" width="72" height="72" alt="Hormuz logo">
+        <div>
+          <p class="footer-name">Hormuz Beverages</p>
+          <p>Sparkling drinks, made in Oman.</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#drinks">Our drinks</a>
+        <a href="#why">Why Hormuz</a>
+        <a href="#markets">Markets</a>
+        <a href="#wholesale">Wholesale</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <p>Follow us</p>
+        <a href="https://www.instagram.com/hormuz.bevoman" target="_blank" rel="noopener">Instagram · @hormuz.bevoman</a>
+      </div>
+    </div>
+    <p class="wrap footer-copy">© <span data-year>2027</span> Hormuz Beverages · Made in Oman</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
 </body>
 </html>
